@@ -1,0 +1,2 @@
+rootProject.name = "BEBO_Movies_v5"
+include ':app'
