@@ -8,7 +8,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.bebo.movies"
+        applicationId "com.bebo.movies.pro"
         minSdk 24
         targetSdk 34
         versionCode 5
